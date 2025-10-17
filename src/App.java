@@ -7,4 +7,8 @@ public class App {
         System.out.println("Mi aporte al repositorio");
         
     }
+
+    public static void haner() {
+        System.out.println("¡Comentario de Haner Camilo!");
+    }
 }
